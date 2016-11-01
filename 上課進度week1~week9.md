@@ -1,4 +1,4 @@
-week1
+# week1
 
 了解為什麼我們要來學校學習，以及學習程式語言和計算機概論的意義
 
@@ -8,9 +8,9 @@ week1
 
  
 
-week2
+# week2
 
-目的：學習如何創立自己的github架構
+## 目的：學習如何創立自己的github架構
 
 註冊完並且登入github之後
 
@@ -75,9 +75,9 @@ EXTRA 顯示隱藏檔案
 
  
 
-week3
+# week3
 
-目的：學習在github創建資料以及使用shareX
+## 目的：學習在github創建資料以及使用shareX
 
 step1 創建資料
 到自己倉儲點擊"Create new file"
@@ -101,17 +101,17 @@ step2 使用shareX
 
  
 
-week4
+# week4
 
-目的：如何使用git指令來進行改版，以及更新遠端檔案的工作
+## 目的：如何使用git指令來進行改版，以及更新遠端檔案的工作
 
 詳情請見week6影片
 
  
 
-week5
+# week5
 
-目的：建立上傳身分
+## 目的：建立上傳身分
 
 詳情請見week6影片 (說明時間點 4：20～5：50)
 
@@ -121,14 +121,14 @@ week5
 
  
 
-week6
+# week6
 
-目的：國慶日休假一天，做了影片
+## 目的：國慶日休假一天，做了影片
 https://www.youtube.com/watch?v=Zd6Gu13Iips
 
-week7
+# week7
 
-目的：編輯與使用投影片
+## 目的：編輯與使用投影片
 
 打開mini2016fall/start.bat
 
@@ -158,12 +158,12 @@ Ctrl + r = 將選取的項目右移
 
 week8
 
-目的：建立自己的投影片網站和github網站
+## 目的：建立自己的投影片網站和github網站
 
 (待補完)
 
  
 
-week9
+# week9
 
-目的：複習week1～week8的內容
+## 目的：複習week1～week8的內容
