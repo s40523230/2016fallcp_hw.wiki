@@ -11,17 +11,26 @@
 
 
 **@edit & @button 用法**
+
 ctrl+b 用法
+
 try: except: 用法
+
 
 **網誌的功能：**
 Web blog = Weblog(WWW → browser)
+
     category
+
     tag
+
     search
+
     date
+
 由 pelican 將 markdown 格式內容轉為有架構的 html
 
 
 # 作業：
+
 到圖書館借上課相關書籍，w13前打出心得
